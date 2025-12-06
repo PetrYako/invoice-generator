@@ -1,6 +1,8 @@
 # Invoice Generator
 
 A free, browser-based invoice generator that creates professional invoices instantly. No sign-up required, no data stored on servers — everything happens right in your browser.
+<img width="2455" height="1254" alt="image" src="https://github.com/user-attachments/assets/c699cc2f-3828-467e-8996-22cfc20bf929" />
+
 
 ## What You Can Do
 
